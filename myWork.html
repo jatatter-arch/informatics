@@ -1,20 +1,83 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>My Work</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Work | Jalen Tattersall Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="my-work">
-<div class="work-card">
+  <header class="site-header">
+    <h1 class="site-title">Jalen Tattersall</h1>
+    <p class="site-tagline">Informatics Portfolio · Fall 2026</p>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">About Me</a></li>
+        <li><a href="myWork.html" aria-current="page">My Work</a></li>
+      </ul>
+    </nav>
+  </header>
 
-</div>
-<div class="work-card">
+  <main>
+    <h2>My Work</h2>
+    <p class="intro">Three projects from this semester: generative art in p5.js, a song coded in Strudel, and data visualizations made in R.</p>
+    <ul class="toc">
+      <li><a href="#art">Generative Art</a></li>
+      <li><a href="#song">Strudel Song</a></li>
+      <li><a href="#data">R Data Visualizations</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+    </ul>
 
-</div>
-<div class="work-card">
+    <!-- 1. Generative art -->
+    <section class="project" id="art">
+      <h3>Generative Ridgelines (p5.js Generative Art)</h3>
+      <iframe class="embed embed-art" src="https://editor.p5js.org/JalenT/full/JIUnuOZLu" title="Generative Ridgelines, a p5.js generative art sketch" loading="lazy"></iframe>
+      <p class="caption">This sketch draws layered mountain ridgelines based on the Tetons where I grew up. Each run picks one color family at random, every layer gets darker as it comes toward you, and moving the mouse sets the sun behind the peaks. The trick I found most useful was noise() with noiseSeed(), which makes smooth, natural looking ridgelines that change every time the sketch runs.</p>
+      <a class="open-link" href="https://editor.p5js.org/JalenT/sketches/JIUnuOZLu" target="_blank" rel="noopener">Open the sketch in the p5.js editor ↗</a>
+      <p class="note">Reload the sketch for a new mountain range and color.</p>
+    </section>
 
-</div>
-</div>
+    <!-- 2. Strudel song -->
+    <section class="project" id="song">
+      <h3>Late Night Circuit (Strudel Song)</h3>
+      <iframe class="embed embed-music" src="https://strudel.cc/#Ly8gSmFsZW4gVGF0dGVyc2FsbCDCtyBGaW5hbCB2ZXJzaW9uCnNldGNwcygwLjUpCgovLyBEUlVNUyAoc29mdGVyIHNvIHRoZSBwaWFubyBsZWFkcykKZHJ1bXM6IHMoImJkIH4gW34gYmRdIH4sIH4gc2QgfiBzZCwgPGhoKjQgaGgqOD4iKQogIC5iYW5rKCJSb2xhbmRUUjkwOSIpCiAgLmxwZigyNTAwKQogIC5nYWluKDAuNDUpCgovLyBMRUZUIEhBTkQgUElBTk8gKEFsYmVydGkgYmFzcyBwYXR0ZXJuKQpsZWZ0aGFuZDogbm90ZSgiPFtjMyBnMyBlMyBnM10qMiBbYTIgZTMgYzMgZTNdKjIgW2YyIGMzIGEyIGMzXSoyIFtnMiBkMyBiMiBkM10qMj4iKQogIC5zb3VuZCgicGlhbm8iKQogIC5yb29tKDAuNSkKICAuZ2FpbigwLjU1KQoKLy8gQkFTUyAobG93IHBpYW5vIG9jdGF2ZSkKYmFzczogbm90ZSgiPGMyIGExIGYxIGcxPiIpCiAgLnNvdW5kKCJwaWFubyIpCiAgLmdhaW4oMC41KQoKLy8gU1RSSU5HUyAoc3VzdGFpbmVkIGNob3JkcykKc3RyaW5nczogbm90ZSgiPFtjNCxlNCxnNF0gW2EzLGM0LGU0XSBbZjMsYTMsYzRdIFtnMyxiMyxkNF0%2BIikKICAuc291bmQoImdtX3N0cmluZ19lbnNlbWJsZV8xIikKICAuYXR0YWNrKDAuMykKICAucm9vbSgwLjYpCiAgLmdhaW4oMC4zNSkKCi8vIE1FTE9EWSAocmlnaHQgaGFuZCBwaWFubykKbWVsb2R5OiBuKCIwIDIgNCBfIDMgfiAyIDEiLmFkZCgiPDAgMCAtMiAtMz4iKSkKICAuc2NhbGUoIkM1Om1ham9yIikKICAuc291bmQoInBpYW5vIikKICAucm9vbSgwLjYpCiAgLmdhaW4oMC43NSkK" title="Late Night Circuit, a song coded in Strudel" loading="lazy"></iframe>
+      <p class="caption">This is a song built from five labeled tracks: soft 909 drums, a left hand piano part, a low piano bass, sustained strings and a right hand melody. Press play in the editor to hear it. My first version was drum and synth driven, but my roommate said it needed more piano and a more classical feel, so I rebuilt it around a broken chord piano part and turned the drums down to support it.</p>
+      <a class="open-link" href="https://strudel.cc/#Ly8gSmFsZW4gVGF0dGVyc2FsbCDCtyBGaW5hbCB2ZXJzaW9uCnNldGNwcygwLjUpCgovLyBEUlVNUyAoc29mdGVyIHNvIHRoZSBwaWFubyBsZWFkcykKZHJ1bXM6IHMoImJkIH4gW34gYmRdIH4sIH4gc2QgfiBzZCwgPGhoKjQgaGgqOD4iKQogIC5iYW5rKCJSb2xhbmRUUjkwOSIpCiAgLmxwZigyNTAwKQogIC5nYWluKDAuNDUpCgovLyBMRUZUIEhBTkQgUElBTk8gKEFsYmVydGkgYmFzcyBwYXR0ZXJuKQpsZWZ0aGFuZDogbm90ZSgiPFtjMyBnMyBlMyBnM10qMiBbYTIgZTMgYzMgZTNdKjIgW2YyIGMzIGEyIGMzXSoyIFtnMiBkMyBiMiBkM10qMj4iKQogIC5zb3VuZCgicGlhbm8iKQogIC5yb29tKDAuNSkKICAuZ2FpbigwLjU1KQoKLy8gQkFTUyAobG93IHBpYW5vIG9jdGF2ZSkKYmFzczogbm90ZSgiPGMyIGExIGYxIGcxPiIpCiAgLnNvdW5kKCJwaWFubyIpCiAgLmdhaW4oMC41KQoKLy8gU1RSSU5HUyAoc3VzdGFpbmVkIGNob3JkcykKc3RyaW5nczogbm90ZSgiPFtjNCxlNCxnNF0gW2EzLGM0LGU0XSBbZjMsYTMsYzRdIFtnMyxiMyxkNF0%2BIikKICAuc291bmQoImdtX3N0cmluZ19lbnNlbWJsZV8xIikKICAuYXR0YWNrKDAuMykKICAucm9vbSgwLjYpCiAgLmdhaW4oMC4zNSkKCi8vIE1FTE9EWSAocmlnaHQgaGFuZCBwaWFubykKbWVsb2R5OiBuKCIwIDIgNCBfIDMgfiAyIDEiLmFkZCgiPDAgMCAtMiAtMz4iKSkKICAuc2NhbGUoIkM1Om1ham9yIikKICAuc291bmQoInBpYW5vIikKICAucm9vbSgwLjYpCiAgLmdhaW4oMC43NSkK" target="_blank" rel="noopener">Open the song in Strudel ↗</a>
+      <p class="note">Click inside the player and press play (or Ctrl + Enter) to start the music.</p>
+    </section>
+
+    <!-- 3. R data visualizations -->
+    <section class="project" id="data">
+      <h3>R You Watching? Attack on Titan by the Numbers (R Data Visualizations)</h3>
+      <p class="caption">I used R to pull episode data for Attack on Titan from TVmaze and made three graphs about its ratings and episode descriptions. The most interesting part was that the data disagreed with me: Season 1 is my favorite, but it holds the show's lowest rated episodes.</p>
+
+      <div class="viz-grid">
+        <figure>
+          <img src="images/01_episode_ratings.png" alt="Histogram titled Attack on Titan Rarely Misses, showing ratings for all 89 Attack on Titan episodes. Ratings run from about 7.8 to 9.8, and most episodes fall between 8.5 and 9.5, with the tallest bars at 13 episodes each. Only a few episodes sit at the low end near 8.0.">
+          <figcaption><strong>Episode ratings histogram.</strong> Most episodes score between 8.5 and 9.5 and the median is 9.0. The few low ratings near 8.0 all come from Season 1, which pulls the mean down to about 8.94.</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/02_ratings_over_time.png" alt="Line graph titled Attack on Titan Levels Up After Season 1, showing each episode's rating in airing order from episode 1 to 89. Ratings start around 8 in the first 20 episodes, then rise and mostly stay between 8.5 and 9.8 for the rest of the series, peaking at 9.8 twice.">
+          <figcaption><strong>Ratings over time.</strong> Ratings climb after Season 1, which averages 8.4 while the later seasons average about 9.15. The peaks are "Warrior" in Season 2 and "Hero" in Season 3 at 9.8, and the finale rates a full point higher than the first episode.</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/03_summary_words.png" alt="Bar chart titled Eren Owns the Story, Freedom Barely Gets Named, counting how many episode descriptions mention each term. Eren appears in 39 descriptions, Mikasa in 13, Levi in 6, and the word free in only 2.">
+          <figcaption><strong>Words in episode descriptions.</strong> Eren is named in 39 of 89 episode descriptions, about three times as often as Mikasa. Freedom is the show's main theme to me, yet "free" shows up only twice, so the theme lives in the story more than in the summaries.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Reflection -->
+    <section class="reflection" id="reflection">
+      <h2>Reflection</h2>
+      <p>The connection I see across all three projects is that I set the rules and let the code fill in the details. In p5.js my rules were one color family and layers that darken toward the viewer, and noise() drew a new mountain range every run. In Strudel I stacked labeled patterns, and one note from my roommate turned a drum heavy track into a piano and strings piece by changing a few sounds and volumes. In R the data pushed back on me, since I picked Season 1 of Attack on Titan as the best and the ratings put it last. The skill I built this semester is working in small loops: change one thing, run it, look at the result, and decide whether to keep it. Next I want to combine two of these projects by feeding real elevation data for the Tetons into my p5.js sketch, so the mountains on screen match the ones I grew up with.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Jalen Tattersall · I101 Introduction to Informatics · Indiana University · Fall 2026</p>
+  </footer>
 </body>
 </html>
